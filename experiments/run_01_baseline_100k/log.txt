@@ -1,0 +1,414 @@
+---------------------------------
+| balatro/           |          |
+|    ante_reached    | 1        |
+|    rounds_beaten   | 0.00299  |
+|    win_rate        | 0        |
+| rollout/           |          |
+|    ep_len_mean     | 8.92     |
+|    ep_rew_mean     | -0.203   |
+| time/              |          |
+|    fps             | 1343     |
+|    iterations      | 1        |
+|    time_elapsed    | 4        |
+|    total_timesteps | 6144     |
+---------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.00158     |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 9.49        |
+|    ep_rew_mean          | -0.204      |
+| time/                   |             |
+|    fps                  | 1097        |
+|    iterations           | 2           |
+|    time_elapsed         | 11          |
+|    total_timesteps      | 12288       |
+| train/                  |             |
+|    approx_kl            | 0.033823807 |
+|    clip_fraction        | 0.229       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.82       |
+|    explained_variance   | -6.42       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.102      |
+|    n_updates            | 10          |
+|    policy_gradient_loss | -0.0248     |
+|    value_loss           | 0.0411      |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0066      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 10          |
+|    ep_rew_mean          | -0.204      |
+| time/                   |             |
+|    fps                  | 1057        |
+|    iterations           | 3           |
+|    time_elapsed         | 17          |
+|    total_timesteps      | 18432       |
+| train/                  |             |
+|    approx_kl            | 0.016513506 |
+|    clip_fraction        | 0.209       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.7        |
+|    explained_variance   | -10.4       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.109      |
+|    n_updates            | 20          |
+|    policy_gradient_loss | -0.0291     |
+|    value_loss           | 0.00321     |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.00164     |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 10.4        |
+|    ep_rew_mean          | -0.206      |
+| time/                   |             |
+|    fps                  | 1034        |
+|    iterations           | 4           |
+|    time_elapsed         | 23          |
+|    total_timesteps      | 24576       |
+| train/                  |             |
+|    approx_kl            | 0.015777031 |
+|    clip_fraction        | 0.161       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.59       |
+|    explained_variance   | -15.4       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.1        |
+|    n_updates            | 30          |
+|    policy_gradient_loss | -0.0258     |
+|    value_loss           | 0.000369    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.00799     |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 10          |
+|    ep_rew_mean          | -0.205      |
+| time/                   |             |
+|    fps                  | 1011        |
+|    iterations           | 5           |
+|    time_elapsed         | 30          |
+|    total_timesteps      | 30720       |
+| train/                  |             |
+|    approx_kl            | 0.020244924 |
+|    clip_fraction        | 0.226       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.53       |
+|    explained_variance   | -11.6       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.111      |
+|    n_updates            | 40          |
+|    policy_gradient_loss | -0.0342     |
+|    value_loss           | 0.000147    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0031      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 9.31        |
+|    ep_rew_mean          | -0.203      |
+| time/                   |             |
+|    fps                  | 995         |
+|    iterations           | 6           |
+|    time_elapsed         | 37          |
+|    total_timesteps      | 36864       |
+| train/                  |             |
+|    approx_kl            | 0.016832039 |
+|    clip_fraction        | 0.258       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.64       |
+|    explained_variance   | -8.23       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.115      |
+|    n_updates            | 50          |
+|    policy_gradient_loss | -0.0356     |
+|    value_loss           | 0.00012     |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.00455     |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 9.41        |
+|    ep_rew_mean          | -0.204      |
+| time/                   |             |
+|    fps                  | 990         |
+|    iterations           | 7           |
+|    time_elapsed         | 43          |
+|    total_timesteps      | 43008       |
+| train/                  |             |
+|    approx_kl            | 0.016977329 |
+|    clip_fraction        | 0.264       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.79       |
+|    explained_variance   | -6.53       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.116      |
+|    n_updates            | 60          |
+|    policy_gradient_loss | -0.0374     |
+|    value_loss           | 7.99e-05    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.00892     |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 8.76        |
+|    ep_rew_mean          | -0.202      |
+| time/                   |             |
+|    fps                  | 991         |
+|    iterations           | 8           |
+|    time_elapsed         | 49          |
+|    total_timesteps      | 49152       |
+| train/                  |             |
+|    approx_kl            | 0.015534095 |
+|    clip_fraction        | 0.227       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.85       |
+|    explained_variance   | -3.73       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.129      |
+|    n_updates            | 70          |
+|    policy_gradient_loss | -0.0381     |
+|    value_loss           | 7.07e-05    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0147      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 8.49        |
+|    ep_rew_mean          | -0.201      |
+| time/                   |             |
+|    fps                  | 983         |
+|    iterations           | 9           |
+|    time_elapsed         | 56          |
+|    total_timesteps      | 55296       |
+| train/                  |             |
+|    approx_kl            | 0.018982798 |
+|    clip_fraction        | 0.212       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.91       |
+|    explained_variance   | -3.46       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.128      |
+|    n_updates            | 80          |
+|    policy_gradient_loss | -0.0354     |
+|    value_loss           | 5.92e-05    |
+-----------------------------------------
+----------------------------------------
+| balatro/                |            |
+|    ante_reached         | 1          |
+|    rounds_beaten        | 0.01       |
+|    win_rate             | 0          |
+| rollout/                |            |
+|    ep_len_mean          | 8.79       |
+|    ep_rew_mean          | -0.201     |
+| time/                   |            |
+|    fps                  | 987        |
+|    iterations           | 10         |
+|    time_elapsed         | 62         |
+|    total_timesteps      | 61440      |
+| train/                  |            |
+|    approx_kl            | 0.01859737 |
+|    clip_fraction        | 0.202      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -4.93      |
+|    explained_variance   | -1.77      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.124     |
+|    n_updates            | 90         |
+|    policy_gradient_loss | -0.0357    |
+|    value_loss           | 5.65e-05   |
+----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0189      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 8.62        |
+|    ep_rew_mean          | -0.2        |
+| time/                   |             |
+|    fps                  | 986         |
+|    iterations           | 11          |
+|    time_elapsed         | 68          |
+|    total_timesteps      | 67584       |
+| train/                  |             |
+|    approx_kl            | 0.014622045 |
+|    clip_fraction        | 0.205       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.98       |
+|    explained_variance   | -1.82       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.126      |
+|    n_updates            | 100         |
+|    policy_gradient_loss | -0.0349     |
+|    value_loss           | 4.81e-05    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0203      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 8.59        |
+|    ep_rew_mean          | -0.201      |
+| time/                   |             |
+|    fps                  | 986         |
+|    iterations           | 12          |
+|    time_elapsed         | 74          |
+|    total_timesteps      | 73728       |
+| train/                  |             |
+|    approx_kl            | 0.014334753 |
+|    clip_fraction        | 0.185       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.95       |
+|    explained_variance   | -1.27       |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.114      |
+|    n_updates            | 110         |
+|    policy_gradient_loss | -0.0308     |
+|    value_loss           | 5.67e-05    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0185      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 9.17        |
+|    ep_rew_mean          | -0.2        |
+| time/                   |             |
+|    fps                  | 985         |
+|    iterations           | 13          |
+|    time_elapsed         | 81          |
+|    total_timesteps      | 79872       |
+| train/                  |             |
+|    approx_kl            | 0.014513381 |
+|    clip_fraction        | 0.192       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.94       |
+|    explained_variance   | -0.995      |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.132      |
+|    n_updates            | 120         |
+|    policy_gradient_loss | -0.0331     |
+|    value_loss           | 5.81e-05    |
+-----------------------------------------
+----------------------------------------
+| balatro/                |            |
+|    ante_reached         | 1          |
+|    rounds_beaten        | 0.0173     |
+|    win_rate             | 0          |
+| rollout/                |            |
+|    ep_len_mean          | 8.41       |
+|    ep_rew_mean          | -0.201     |
+| time/                   |            |
+|    fps                  | 989        |
+|    iterations           | 14         |
+|    time_elapsed         | 86         |
+|    total_timesteps      | 86016      |
+| train/                  |            |
+|    approx_kl            | 0.01370642 |
+|    clip_fraction        | 0.189      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -4.92      |
+|    explained_variance   | -0.46      |
+|    learning_rate        | 0.0003     |
+|    loss                 | -0.117     |
+|    n_updates            | 130        |
+|    policy_gradient_loss | -0.0327    |
+|    value_loss           | 4.23e-05   |
+----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0158      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 8.7         |
+|    ep_rew_mean          | -0.2        |
+| time/                   |             |
+|    fps                  | 986         |
+|    iterations           | 15          |
+|    time_elapsed         | 93          |
+|    total_timesteps      | 92160       |
+| train/                  |             |
+|    approx_kl            | 0.013894796 |
+|    clip_fraction        | 0.176       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.87       |
+|    explained_variance   | -0.576      |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.106      |
+|    n_updates            | 140         |
+|    policy_gradient_loss | -0.0305     |
+|    value_loss           | 4.22e-05    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0273      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 8.67        |
+|    ep_rew_mean          | -0.199      |
+| time/                   |             |
+|    fps                  | 992         |
+|    iterations           | 16          |
+|    time_elapsed         | 99          |
+|    total_timesteps      | 98304       |
+| train/                  |             |
+|    approx_kl            | 0.013492371 |
+|    clip_fraction        | 0.179       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.84       |
+|    explained_variance   | -0.728      |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.119      |
+|    n_updates            | 150         |
+|    policy_gradient_loss | -0.0306     |
+|    value_loss           | 3.91e-05    |
+-----------------------------------------
+-----------------------------------------
+| balatro/                |             |
+|    ante_reached         | 1           |
+|    rounds_beaten        | 0.0361      |
+|    win_rate             | 0           |
+| rollout/                |             |
+|    ep_len_mean          | 9.41        |
+|    ep_rew_mean          | -0.198      |
+| time/                   |             |
+|    fps                  | 998         |
+|    iterations           | 17          |
+|    time_elapsed         | 104         |
+|    total_timesteps      | 104448      |
+| train/                  |             |
+|    approx_kl            | 0.013407235 |
+|    clip_fraction        | 0.179       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | -4.78       |
+|    explained_variance   | -0.274      |
+|    learning_rate        | 0.0003      |
+|    loss                 | -0.113      |
+|    n_updates            | 160         |
+|    policy_gradient_loss | -0.0315     |
+|    value_loss           | 5.34e-05    |
+-----------------------------------------

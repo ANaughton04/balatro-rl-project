@@ -6,11 +6,9 @@ from sb3_contrib import MaskablePPO
 from stable_baselines3.common.vec_env import SubprocVecEnv, VecMonitor
 from stable_baselines3.common.callbacks import BaseCallback, CheckpointCallback
 from jackdaw.env import BalatroGymnasiumEnv, DirectAdapter
-from stable_baselines3.common.logger import configure
+from stable_baselines3.common.logger import Logger, configure, make_output_format
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT_DIR))
-sys.path.insert(0, str(ROOT_DIR / 'jackdaw-balatro'))
 
 class BalatroMetricsCallback(BaseCallback):
     """
@@ -23,7 +21,7 @@ class BalatroMetricsCallback(BaseCallback):
                 self.logger.record_mean('balatro/ante_reached', info['balatro/ante_reached'])
                 self.logger.record_mean('balatro/rounds_beaten', info['balatro/rounds_beaten'])
                 self.logger.record_mean('balatro/win_rate', float(info['balatro/won']))
-            return True
+        return True
 
 
 
@@ -48,7 +46,8 @@ def make_env(rank: int, seed: int = 4):
 if __name__ == '__main__':
     #6 parellel environments for training
     NUM_ENVS = 6
-    RUN_NAME = 'run_01_baseline_shaped'
+    TOTAL_TIMESTEPS = 100_000
+    RUN_NAME = 'run_01_baseline_100k'
     EXP_DIR = ROOT_DIR / 'experiments' / RUN_NAME
     LOG_DIR = ROOT_DIR / 'logs' / RUN_NAME
     MODEL_DIR = ROOT_DIR / 'models' / RUN_NAME
@@ -66,7 +65,7 @@ if __name__ == '__main__':
 
     #Save checkpoints every ~100k steps
     checkpoint_callback = CheckpointCallback(
-        save_freq = max(100_000 // NUM_ENVS, 1),
+        save_freq = max(50_000 // NUM_ENVS, 1),
         save_path = str(MODEL_DIR),
         name_prefix = 'balatro_mask_ppo'
     )
@@ -89,17 +88,26 @@ if __name__ == '__main__':
 
 
     #Adding a custom logger to create txt and csv files for each training run
-    custom_logger = configure(str(EXP_DIR), ['stdout', 'log', 'csv', 'tensorboard'])
+    custom_logger = Logger(
+        folder = str(EXP_DIR), 
+        output_formats = [
+            make_output_format('stdout', str(EXP_DIR)),
+            make_output_format('log', str(EXP_DIR)),
+            make_output_format('csv', str(EXP_DIR)),
+            make_output_format('tensorboard', str(LOG_DIR)),
+        ])
+    
     model.set_logger(custom_logger)
 
     print('Starting training run...')
     model.learn(
-        total_timesteps = 1_000_000,
+        total_timesteps = TOTAL_TIMESTEPS,
         callback = [checkpoint_callback, metrics_callback],
         progress_bar = False
     )
 
-    model.save(str(MODEL_DIR / 'balatro_final'))
+    final_model_path = MODEL_DIR / 'balatro_final'
+    model.save(str(final_model_path))
     vec_env.close()
     print('Training complete!  Model saved to ./models/balatro_final.zip')
 
