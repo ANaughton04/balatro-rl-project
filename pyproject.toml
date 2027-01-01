@@ -5,10 +5,15 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "duckdb>=2.0.1",
     "gymnasium>=1.4.0",
     "jackdaw",
+    "pandas>=3.1.2",
+    "plotly>=7.3.0",
+    "pyarrow>=26.0.1",
     "sb3-contrib>=2.9.2",
     "stable-baselines3>=2.9.2",
+    "streamlit>=1.69.0",
     "tensorboard>=2.21.0",
     "torch>=2.14.1",
 ]

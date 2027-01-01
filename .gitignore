@@ -15,3 +15,9 @@ models/
 *.zip
 **/events.out.tfevents*
 .DS_Store
+
+# Local telemetry databases and parquet artifacts
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet

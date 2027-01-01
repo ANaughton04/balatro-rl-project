@@ -22,7 +22,7 @@ def main():
         rel = p.relative_to(ROOT)
         if any(
             part.startswith(".")
-            or part in ("jackdaw-balatro", "__pycache__", "logs", "models")
+            or part in ("jackdaw-balatro", "__pycache__", "logs", "models", 'data')
             for part in rel.parts
         ):
             continue

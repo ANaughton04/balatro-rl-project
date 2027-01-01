@@ -1,6 +1,7 @@
 import os
 import torch
 import sys
+import json
 from pathlib import Path
 from sb3_contrib import MaskablePPO
 from stable_baselines3.common.vec_env import SubprocVecEnv, VecMonitor
@@ -51,6 +52,12 @@ if __name__ == '__main__':
     EXP_DIR = ROOT_DIR / 'experiments' / RUN_NAME
     LOG_DIR = ROOT_DIR / 'logs' / RUN_NAME
     MODEL_DIR = ROOT_DIR / 'models' / RUN_NAME
+    BACK_KEYS = ['b_red']
+    STAKES = [1]
+    (MODEL_DIR / 'run_config.json').write_text(
+        json.dumps({'back_keys': BACK_KEYS, 'stakes': STAKES}, indent = 2),
+        encoding = 'utf-8'
+    )
     os.makedirs(EXP_DIR, exist_ok = True)
     os.makedirs(LOG_DIR, exist_ok = True)
     os.makedirs(MODEL_DIR, exist_ok = True)
@@ -109,6 +116,6 @@ if __name__ == '__main__':
     final_model_path = MODEL_DIR / 'balatro_final'
     model.save(str(final_model_path))
     vec_env.close()
-    print('Training complete!  Model saved to ./models/balatro_final.zip')
+    print(f'Training complete!  Model saved to {final_model_path}')
 
 
